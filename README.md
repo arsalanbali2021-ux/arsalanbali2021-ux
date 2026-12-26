@@ -1,6 +1,6 @@
 <!-- HEADER:START -->
 
-<img src="generated/header.svg?v=0a0c1f55" width="100%" alt="Arsalan Bali. Student in Mumbai, heading into AI/ML. I build practical tools in Python and JavaScript." />
+<img src="generated/header.svg?v=bb321e55" width="100%" alt="Arsalan Bali. Student in Mumbai, heading into AI/ML. I build practical tools in Python and JavaScript." />
 
 <!-- HEADER:END -->
 
@@ -52,6 +52,6 @@ Python · JavaScript · SQL · Flask · SQLAlchemy · MySQL · pandas · pytest 
 
 <!-- UPDATED:START -->
 
-<sub>Updated automatically from live GitHub data on 25 Dec 2026.</sub>
+<sub>Updated automatically from live GitHub data on 26 Dec 2026.</sub>
 
 <!-- UPDATED:END -->
